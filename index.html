@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal de Transparência – Complexo Esportivo Barro Vermelho</title>
+  <style>
+    /* Estilos gerais */
+    :root {
+      --cor-marrom: #8B4513;       /* marrom terroso */
+      --cor-laranja: #D2691E;      /* laranja queimado (siena) */
+      --cor-verde: #556B2F;        /* verde musgo escuro */
+      --cor-creme: #FDF8F4;        /* fundo claro amarelado */
+      --cor-texto: #333333;        /* texto principal em cinza-escuro */
+      --cor-texto-claro: #ffffff;  /* texto claro (branco) */
+    }
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: sans-serif;
+      line-height: 1.6;
+      background-color: var(--cor-creme);
+      color: var(--cor-texto);
+    }
+    a {
+      color: var(--cor-laranja);
+      text-decoration: none;
+    }
+    a:hover, a:focus {
+      text-decoration: underline;
+    }
+    /* Cabeçalho */
+    header {
+      background-color: var(--cor-marrom);
+      color: var(--cor-texto-claro);
+      padding: 1rem 2rem;
+      text-align: center;
+      position: relative;
+    }
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+    /* Título principal do portal */
+    main h2 {
+      font-size: 1.6rem;
+      color: var(--cor-marrom);
+      text-align: center;
+      margin: 2rem 0 1rem;
+    }
+    /* Texto de introdução */
+    .intro {
+      max-width: 800px;
+      margin: 0 auto 2rem;
+      text-align: center;
+      font-size: 1rem;
+    }
+    .intro p {
+      margin-bottom: 1rem;
+    }
+    /* Seção de links úteis */
+    .links-uteis {
+      max-width: 800px;
+      margin: 0 auto 2.5rem;
+      padding: 0 1rem;
+    }
+    .links-uteis h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: var(--cor-verde);
+    }
+    .links-uteis ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .links-uteis li {
+      margin: 0.3rem 0;
+    }
+    .links-uteis li a::before {
+      content: "⤷ ";  /* seta decorativa antes do link */
+    }
+    /* Lista de propostas */
+    .propostas {
+      max-width: 800px;
+      margin: 0 auto 2.5rem;
+      padding: 0 1rem;
+    }
+    .propostas h3 {
+      font-size: 1.2rem;
+      margin: 2rem 0 0.5rem;
+      color: var(--cor-verde);
+    }
+    .propostas ul {
+      list-style: disc;
+      padding-left: 1.2rem;
+    }
+    .propostas li {
+      margin: 0.5rem 0;
+    }
+    .propostas span.status {
+      font-weight: bold;
+      color: var(--cor-laranja);
+    }
+    /* Rodapé */
+    footer {
+      background-color: var(--cor-marrom);
+      color: var(--cor-texto-claro);
+      text-align: center;
+      padding: 1rem 2rem;
+    }
+    footer p {
+      margin-bottom: 0.5rem;
+    }
+    .social-links a {
+      margin: 0 0.5rem;
+      color: var(--cor-texto-claro);
+      font-weight: bold;
+    }
+    .social-links a:hover {
+      text-decoration: underline;
+    }
+    /* Responsividade */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+      main h2 {
+        font-size: 1.4rem;
+      }
+      .links-uteis, .propostas {
+        padding: 0 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Complexo Esportivo Barro Vermelho</h1>
+  </header>
+
+  <main>
+    <h2>Portal de Transparência</h2>
+    <div class="intro">
+      <p><strong>Bem-vindo(a) ao Portal de Transparência</strong> do Complexo Esportivo Barro Vermelho. Nosso compromisso é <strong>promover a transparência</strong> e garantir o acesso público às informações sobre nossos projetos e recursos.</p>
+      <p>Abaixo você encontra dados, links e documentos referentes às nossas parcerias e iniciativas, reforçando nossa responsabilidade e <strong>compromisso público</strong> com a comunidade.</p>
+    </div>
+
+    <section class="links-uteis">
+      <h3>Links Úteis</h3>
+      <ul>
+        <li><a href="https://portaldatransparencia.gov.br/" target="_blank" rel="noopener">Portal da Transparência</a></li>
+        <li><a href="https://portaldatransparencia.gov.br/convenios/957712" target="_blank" rel="noopener">Convênio 957712</a></li>
+        <li><a href="https://portaldatransparencia.gov.br/emendas/detalhe?codigoEmenda=202419830018" target="_blank" rel="noopener">Emenda Parlamentar 202419830018</a></li>
+      </ul>
+    </section>
+
+    <section class="propostas">
+      <h3>Propostas e Status</h3>
+      <ul>
+        <li>Transfere 004970/2022 – <span class="status">Em Prestação de Contas</span> – PEDAGOGIA DAS AFRICANIDADES I</li>
+        <li>Transfere 002584/2024 – <span class="status">Em Execução</span> – PEDAGOGIA DAS AFRICANIDADES II</li>
+        <li>Transfere 052017/2023 – <span class="status">Em Execução</span> – CULTURA NA RUA</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><em>"Construindo transparência com ancestralidade e compromisso público."</em></p>
+    <div class="social-links">
+      <a href="https://www.facebook.com/p/Complexo-Esportivo-Barro-Vermelho-100063760436783/" target="_blank" rel="noopener">Facebook</a>|
+      <a href="https://www.instagram.com/afri.canidade/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </footer>
+
+</body>
+</html>
